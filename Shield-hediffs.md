@@ -3,11 +3,6 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
 ```cs
     public class HediffCompProperties_Shield : HediffCompProperties_Renderable
     {
-        public HediffCompProperties_Shield()
-        {
-            this.compClass = typeof(HediffComp_Shield);
-        }
-
         // Maximum amount of energy that the shield can hold
         public float maxEnergy = 0f;
         // How much energy is recharged every tick
