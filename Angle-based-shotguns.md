@@ -16,7 +16,7 @@ To turn your shotgun angular you'll need to add ``AthenaFramework.AngularShotgun
 
 After that you'll need to change ``Verb_Shoot`` to ``AthenaFramework.Verb_ShootAngularShotgun`` and it should be done
 
-Here's an example of a modified vanilla pump shotgun that uses angle-based shotgun system and shot 13 pellets with 3 degree spread between each pellet
+Here's an example of a modified vanilla pump shotgun that uses angle-based shotgun system and shoots 13 pellets with 3 degree spread between each pellet
 ```xml
   <ThingDef ParentName="BaseHumanMakeableGun">
     <defName>Gun_PumpShotgun</defName>
