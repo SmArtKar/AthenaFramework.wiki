@@ -18,19 +18,14 @@ You can add a comp to your hediffs to create an explosion upon their removal(inc
     }
 ```
 
-Here's an example of a hidden hediff that will create a cloud of tox gas upon attached body part being destroyed or owner's death
+Here's an example of a hediff that will create a cloud of tox gas upon attached body part being destroyed or owner's death
 
 ```xml
   <HediffDef>
     <defName>ToxBomb</defName>
     <label>toxic bomb</label>
-    <description>This part will explode upon destruction. You weren't supposed to see this.</description>
+    <description>This hediff will create a cloud of tox gas upon owner's death of attached part's destruction.</description>
     <hediffClass>HediffWithComps</hediffClass>
-    <stages>
-      <li>
-        <becomeVisible>false</becomeVisible>
-      </li>
-    </stages>
     <comps>
       <li Class="AthenaFramework.HediffCompProperties_Bomb">
         <radius>1.9</radius>
