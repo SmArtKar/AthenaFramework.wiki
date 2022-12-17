@@ -3,7 +3,7 @@ Using ``HediffCompProperties_DamageAmplifier`` hediffs can change the amount of 
 ```cs
     public class HediffCompProperties_DamageAmplifier : HediffCompProperties
     {
-        //Modifier for 
+        //Modifier for all outgoing damage
         public float damageMultiplier = 1f;
     }
 ```
