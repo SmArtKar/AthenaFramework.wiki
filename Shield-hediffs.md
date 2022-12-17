@@ -20,9 +20,6 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
         // Whenever the shield reduces damage/stun of the attack that broke it by what energy it had left(considering energyPerDamageModifier and energyPerStunModifier)
         public bool consumeOverdamage = false;
 
-        // Whenever the shield prevents the owner from using ranged weaponery
-        public bool blockRangedWeapons = false;
-
         // Whenever the shield blocks ranged/explosive/melee damage
         public bool blocksRangedDamage = true;
         public bool blocksExplosions = true;
