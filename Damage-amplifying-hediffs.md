@@ -14,7 +14,7 @@ Here's an example of a hediff that amplifies all outgoing damage by 20%
   <HediffDef>
     <defName>DamageAmplifier</defName>
     <label>damage amplifier</label>
-    <description>A swarm of powerful amplifying nanites that enhance both armor and weapons.</description>
+    <description>A hediff that increases all outgoing damage by 20%.</description>
     <hediffClass>HediffWithComps</hediffClass>
     <comps>
       <li Class="AthenaFramework.HediffCompProperties_DamageAmplifier">
