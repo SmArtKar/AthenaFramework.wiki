@@ -61,3 +61,49 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
         public bool scaleWithOwner = true;
     }
 ```
+
+Here's an example of a hediff that applies a shield with EMP blocking and a glow mote effect
+
+```xml
+  <HediffDef>
+    <defName>ShieldWithEMPBlock</defName>
+    <label>shield with an EMP block</label>
+    <description>A shield hediff that has 200 energy and blocks EMPs.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <comps>
+      <li Class="AthenaFramework.HediffCompProperties_Shield">
+        <maxEnergy>200</maxEnergy>
+        <energyRechargeRate>0.14</energyRechargeRate>
+        <resetDelay>3200</resetDelay>
+
+        <absorbStuns>
+          <li>EMP</li>
+        </absorbStuns>
+        <energyPerStunModifier>0</energyPerStunModifier>
+        <shatterOn /> <!-- This makes shatterOn into an empty list, overriding the default behavior of breaking upon being EMPed -->
+
+        <absorbFleck>ExplosionFlash</absorbFleck>
+        <breakFleck>ExplosionFlash</breakFleck>
+        <shieldBreakEffecter>Shield_Break</shieldBreakEffecter>
+
+        <absorbSound>EnergyShield_AbsorbDamage</absorbSound>
+        <resetSound>EnergyShield_Reset</resetSound>
+
+        <displayGizmo>true</displayGizmo>
+        <gizmoTitle>shield with an EMP block</gizmoTitle>
+        <gizmoTip>A shield hediff that has 200 energy and blocks EMPs.</gizmoTip>
+
+        <minDrawSize>1.2</minDrawSize>
+        <maxDrawSize>1.55</maxDrawSize>
+        <scaleWithOwner>true</scaleWithOwner>
+        <graphicData>
+          <texPath>Other/ShieldBubble</texPath>
+          <graphicClass>Graphic_Single</graphicClass>
+          <shaderType>Transparent</shaderType>
+          <color>(1.0, 0.9, 0.5)</color>
+        </graphicData>
+        <attachedMoteDef>AM_Mote_MechApotheosisGlow</attachedMoteDef>
+      </li>
+    </comps>
+  </HediffDef>
+```
