@@ -11,3 +11,39 @@
         public bool preventBodytype = true;
     }
 ```
+
+Here's an example of a modified vanilla mechlord suit that always has a hulk bodytype texture
+
+```xml
+  <ThingDef ParentName="ApparelArmorPowerBase">
+    <defName>Apparel_MechlordSuit</defName>
+    <label>mechlord suit</label>
+    <description>A power-assisted armor suit packed with mechanitor-assistance gear. The mechlord suit dramatically amplifies a mechanitor's bandwidth, but is somewhat less protective than dedicated heavy armor.</description>
+   
+    ...
+
+    <graphicData>
+      <texPath>Things/Pawn/Humanlike/Apparel/MechlordSuit/MechlordSuit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    
+    ...
+
+    <apparel>
+      <tags>
+        <li>RoyalTier7</li>
+        <li>Mechlord</li>
+      </tags>
+      <wornGraphicPath>Things/Pawn/Humanlike/Apparel/MechlordSuit/MechlordSuit_Hulk</wornGraphicPath>
+    </apparel>
+    
+    ...
+
+    <comps>
+      <li Class="AthenaFramework.CompProperties_CustomApparelBody">
+        <preventBodytype>true</preventBodytype>
+      </li>
+    </comps>
+
+  </ThingDef>
+```
