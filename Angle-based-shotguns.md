@@ -61,3 +61,18 @@ Here's an example of a modified vanilla pump shotgun that uses angle-based shotg
     </modExtensions>
   </ThingDef>
 ```
+
+In case you want to have shotgun-style abilities, you could use ``CompProperties_AbilityLaunchShotgunProjectiles``, just add it like any other ability comp and you're good to go
+```cs
+    public class CompProperties_AbilityLaunchShotgunProjectiles : CompProperties_AbilityEffect
+    {
+        // Projectile that you want to fire
+        public ThingDef projectileDef;
+        // Amount of pellets that your ability fires
+        public int pelletCount;
+        // Angle betweet fired pellets
+        public float pelletAngle;
+        // Chance for a pellet to hit a downed target when passing through a tile with one
+        public float downedHitChance = 0.20f;
+    }
+```
