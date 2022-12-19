@@ -39,6 +39,6 @@ Here's an example of a beam thingdef that has 3 frames, changes a frame every 5 
         <textureChangeDelay>5</textureChangeDelay>
         <sizeTextureAmount>3</sizeTextureAmount>
       </li>
-    /modExtensions>
+    </modExtensions>
   </ThingDef>
 ```
