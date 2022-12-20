@@ -24,9 +24,12 @@ When your beam only has one frame and one size texture:
 
 ```BeamTexPath```
 
+Due to how game loads it's assets, it's important that ``BeamTexPath.png`` still exists, even if your beam uses frame/size textures.
+
 When your beam has only one size texture but multiple frames:
 
 ```
+BeamTexPath
 BeamTexPath1
 BeamTexPath2
 BeamTexPath3
@@ -35,15 +38,17 @@ BeamTexPath3
 When your beam has only one frame but multiple size textures
 
 ```
+BeamTexPath
 BeamTexPathA
 BeamTexPathB
 BeamTexPathC
 ```
 
-When your beam has both multiple frames and size texturs
+When your beam has both multiple frames and size textures
 
 
 ```
+BeamTexPath
 BeamTexPathA1
 BeamTexPathA2
 BeamTexPathB1
