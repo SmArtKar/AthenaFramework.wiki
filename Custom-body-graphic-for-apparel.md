@@ -1,4 +1,4 @@
-``CompProperties_CustomApparelBody`` allows worn apparel to change wearer's body and head textures. Bodygear can also be set to ignore the wearer's bodytype similarly to headgear. Using ``forcedBodytype`` you could also make all apparel on the pawn use a certain bodytype instead of the pawn's original bodytype.
+``CompProperties_CustomApparelBody`` allows worn apparel to change wearer's body and head textures. Bodygear can also be set to ignore the wearer's bodytype similarly to headgear. Using ``forcedBodytype`` you could also make all apparel on the pawn use a certain bodytype instead of the pawn's original bodytype. You can make the body or head completely invisible by just using an empty graphic data or graphic data with 0% opacity.
 
 ```cs
     public class CompProperties_CustomApparelBody : CompProperties
