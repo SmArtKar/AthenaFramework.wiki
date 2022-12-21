@@ -19,6 +19,7 @@
 * [Remove On Severity Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Remove-On-Severity-Comp)
 * [Renderable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Renderable-Hediffs)
 * [Shield Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Shield-Hediffs)
+***
 ### Utilities and Misc
 * [Pawn Hroup Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
 * [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
