@@ -5,6 +5,7 @@
 * [Beam Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Extensions)
 * [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
 * [Beam Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Comps)
+* [Fadeout Beam Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Fadeout-Beam-Comp)
 ***
 ### Weapons
 * [Angle Based Shotguns](https://github.com/SmArtKar/AthenaFramework/wiki/Angle-Based-Shotguns)
