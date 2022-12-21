@@ -1,4 +1,3 @@
-***
 ### [Home Page](https://github.com/SmArtKar/AthenaFramework/wiki)
 ***
 ### Beams
