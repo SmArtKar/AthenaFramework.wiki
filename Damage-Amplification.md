@@ -1,0 +1,70 @@
+Athena supports damage amplification via both hediff and thing comps. You can attach a ``HediffCompProperties_DamageAmplifier`` to a hediff of your choice, or ``CompProperties_DamageAmplifier`` to either a pawn, apparel or bullet. Both of them have two fields:
+```cs
+    public class CompProperties_DamageAmplifier: CompProperties
+    {
+        // List of possible amplification effects
+        public List<AmplificationType> modifiers = new List<AmplificationType>();
+        // Passive damage modifier that's always applied
+        public float damageMultiplier = 1f;
+    }
+```
+```cs
+    public class HediffCompProperties_DamageAmplifier : HediffCompProperties
+    {
+        // List of possible amplification effects
+        public List<AmplificationType> modifiers = new List<AmplificationType>();
+        // Passive damage modifier that's always applied
+        public float damageMultiplier = 1f;
+    }
+```
+
+You can choose what enemies or factions you want to deal increased(or decreased) damage via ``AmplificationType`` objects:
+```cs
+    public class AmplificationType
+    {
+        // List of FleshTypeDefs that are required to trigger the effect
+        public List<FleshTypeDef> fleshTypes;
+        // List of PawnKinds that are required to trigger the effect
+        public List<PawnKindDef> pawnKinds;
+        // List of ThingDefs that are required to trigger the effect
+        public List<ThingDef> thingDefs;
+        // List of HediffDefs that are required to trigger the effect
+        public List<HediffDef> hediffDefs;
+        // Faction that's required to trigger the effect
+        public FactionDef factionDef;
+        // List of mutually exclusive effects. If any effect with a common element in this field has been applied, this effect won't apply
+        public List<string> excluded;
+        // Number by which the damage is modified when the conditions above are met
+        public float modifier = 1f;
+    }
+```
+If you have more than one def field, then only targets which fit all the criteria will trigger the effect. In case you want to make effects mutually exclusive, you could add a string of your choice to ``excluded`` and whenever one effect with that string activates all other effects won't.
+
+Here's an example of two mutually exclusive effects, first of which only triggers against insects with heart attacks and another one that triggers against members of the mechanoid faction.
+```xml
+  <comps>
+    <li Class="AthenaFramework.CompProperties_DamageAmplifier">
+      <modifiers>
+        <li>
+          <fleshTypes>
+            <li>Insectoid</li>
+          </fleshTypes>
+          <hediffDefs>
+            <li>HeartAttack</li>
+          </hediffDefs>
+          <excluded>
+            <li>HeartAttackInsectsOrMechs</li>
+          </excluded>
+          <modifier>1.5</modifier>
+        </li>
+        <li>
+          <factionDef>Mechanoid</factionDef>
+          <excluded>
+            <li>HeartAttackInsectsOrMechs</li>
+          </excluded>
+          <modifier>3.2</modifier>
+        </li>
+      </modifiers>
+    </li>
+  </comps>
+```
