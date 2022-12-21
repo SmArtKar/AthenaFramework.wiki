@@ -34,10 +34,17 @@ You can choose what enemies or factions you want to deal increased(or decreased)
         public FactionDef factionDef;
         // List of mutually exclusive effects. If any effect with a common element in this field has been applied, this effect won't apply
         public List<string> excluded;
+        // Same as above, but applies to all damage amplification from this pawn/object, it's apparel, it's hediffs, etc. Does not intercept with excluded.
+        public List<string> excludedGlobal;
+        // List of target's StatDefs that affect the damage
+        public List<StatDef> targetStatDefs;
+        // List of attacker's StatDefs that affect the damage
+        public List<StatDef> attackerStatDefs;
         // Number by which the damage is modified when the conditions above are met
         public float modifier = 1f;
     }
 ```
+
 If you have more than one def field, then only targets which fit all the criteria will trigger the effect. In case you want to make effects mutually exclusive, you could add a string of your choice to ``excluded`` and whenever one effect with that string activates all other effects won't.
 
 Here's an example of two mutually exclusive effects, first of which only triggers against insects with heart attacks and another one that triggers against members of the mechanoid faction.
