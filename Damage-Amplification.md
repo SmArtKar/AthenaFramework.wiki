@@ -42,6 +42,8 @@ You can choose what enemies or factions you want to deal increased(or decreased)
         public List<StatDef> attackerStatDefs;
         // Number by which the damage is modified when the conditions above are met
         public float modifier = 1f;
+        // Number by which the damage is passively offset when the conditions above are met. Applied after all modifiers.
+        public float offset = 0f;
     }
 ```
 
