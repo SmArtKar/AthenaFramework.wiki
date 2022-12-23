@@ -1,15 +1,7 @@
-Athena supports damage amplification via both hediff and thing comps. You can attach a ``HediffCompProperties_DamageAmplifier`` to a hediff of your choice, or ``CompProperties_DamageAmplifier`` to either a pawn, apparel or projectile. Both of them have two fields:
+Athena supports damage amplification via ``DamageAmplifierExtension`` mod extension. It can be applied to pawns, any ``Thing`` that deals damage, guns, melee weapons, apparel and hediffs. 
+
 ```cs
-    public class CompProperties_DamageAmplifier: CompProperties
-    {
-        // List of possible amplification effects
-        public List<AmplificationType> modifiers = new List<AmplificationType>();
-        // Passive damage modifier that's always applied
-        public float damageMultiplier = 1f;
-    }
-```
-```cs
-    public class HediffCompProperties_DamageAmplifier : HediffCompProperties
+    public class DamageAmplifierExtension : DefModExtension
     {
         // List of possible amplification effects
         public List<AmplificationType> modifiers = new List<AmplificationType>();
@@ -18,7 +10,7 @@ Athena supports damage amplification via both hediff and thing comps. You can at
     }
 ```
 
-You can choose what enemies or factions you want to deal increased(or decreased) damage via ``AmplificationType`` objects:
+You can choose what enemies or factions you want to deal increased(or decreased) damage to via ``AmplificationType`` objects:
 ```cs
     public class AmplificationType
     {
@@ -51,8 +43,8 @@ If you have more than one def field, then only targets which fit all the criteri
 
 Here's an example of two mutually exclusive effects, first of which only triggers against insects with heart attacks and another one that triggers against members of the mechanoid faction.
 ```xml
-  <comps>
-    <li Class="AthenaFramework.CompProperties_DamageAmplifier">
+  <modExtensions>
+    <li Class="AthenaFramework.DamageAmplifierExtension">
       <modifiers>
         <li>
           <fleshTypes>
@@ -75,5 +67,30 @@ Here's an example of two mutually exclusive effects, first of which only trigger
         </li>
       </modifiers>
     </li>
-  </comps>
+  </modExtensions>
 ```
+
+### Information for C# users
+
+In case you want to make your own damage amplifying comp, ``CompProperties_DamageAmplifier`` and ``HediffCompProperties_DamageAmplifier`` exist and can be applied to pawns / turrets / apparel / heddifs. Due to how game saves weapons in ``DamageInfo`` I wasn't able to make them work on guns and melee weapons.
+
+```cs
+    public class CompProperties_DamageAmplifier: CompProperties
+    {
+        // List of possible amplification effects
+        public List<AmplificationType> modifiers = new List<AmplificationType>();
+        // Passive damage modifier that's always applied
+        public float damageMultiplier = 1f;
+    }
+```
+
+```cs
+    public class HediffCompProperties_DamageAmplifier : HediffCompProperties
+    {
+        // List of possible amplification effects
+        public List<AmplificationType> modifiers = new List<AmplificationType>();
+        // Passive damage modifier that's always applied
+        public float damageMultiplier = 1f;
+    }
+```
+
