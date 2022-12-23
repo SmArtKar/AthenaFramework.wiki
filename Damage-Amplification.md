@@ -1,4 +1,4 @@
-Athena supports damage amplification via both hediff and thing comps. You can attach a ``HediffCompProperties_DamageAmplifier`` to a hediff of your choice, or ``CompProperties_DamageAmplifier`` to either a pawn, apparel or bullet. Both of them have two fields:
+Athena supports damage amplification via both hediff and thing comps. You can attach a ``HediffCompProperties_DamageAmplifier`` to a hediff of your choice, or ``CompProperties_DamageAmplifier`` to either a pawn, apparel or projectile. Both of them have two fields:
 ```cs
     public class CompProperties_DamageAmplifier: CompProperties
     {
