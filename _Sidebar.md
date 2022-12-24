@@ -4,6 +4,7 @@
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
 * [Beam Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Extensions)
 * [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
+* [Beam System](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-System)
 * [Beam Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Comps)
 * [Fadeout Beam Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Fadeout-Beam-Comp)
 ***
