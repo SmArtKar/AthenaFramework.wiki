@@ -54,10 +54,3 @@ BeamTexPathA2
 BeamTexPathB1
 BeamTexPathB2
 ```
-
-In order to spawn your beam, you'll need to get your map's ``MapComponent_AthenaRenderer`` and call one of two following functions:
-``BeamInfo CreateActiveBeam(Thing firstPoint, Thing secondPoint, ThingDef beamDef)`` allows to create "active" beams that follow their target
-``StaticBeamInfo CreateStaticBeam(Thing firstPoint, Thing secondPoint, ThingDef beamDef)`` and ``StaticBeamInfo CreateStaticBeam(Vector3 firstPoint, Vector3 secondPoint, ThingDef beamDef, Map map)`` create "static" beams which don't move. ``Vector3`` overload uses object's ``DrawPos`` coordinates and not map tile coordinates.
-
-To destroy a certain beam you can call ``DestroyBeam`` with either your ``BeamInfo``, ``StaticBeamInfo`` or ``BeamRenderer`` object as argument. You can also get ``BeamInfo`` or ``StaticBeamInfo`` from a ``BeamRenderer`` object by using ``GetActiveBeamInfo`` and ``GetStaticBeamInfo`` respectively. 
-
