@@ -1,7 +1,7 @@
-By adding ``CompProperties_HediffBodypartGiver`` on your pawn's thingDef you can make them spawn with certain hediffs on certain bodyparts(or whole body if you don't assign a bodypart)
+By adding ``HediffGiverExtension`` on your pawn's thingDef you can make them spawn with certain hediffs on certain bodyparts(or whole body if you don't assign a bodypart)
 
 ```cs
-    public class CompProperties_HediffBodypartGiver : CompProperties
+    public class HediffGiverExtension : DefModExtension
     {
         public List<HediffBodypartPair> bodypartPairs;
     }
@@ -16,8 +16,8 @@ By adding ``CompProperties_HediffBodypartGiver`` on your pawn's thingDef you can
 Here's an example of how this comp can be used
 
 ```xml
-  <comps>
-    <li Class="AthenaFramework.CompProperties_HediffBodypartGiver">
+  <modExtensions>
+    <li Class="AthenaFramework.HediffGiverExtension">
       <bodypartPairs>
         <li>
           <bodyPartDef>YourBodypart</bodyPartDef>
@@ -29,5 +29,5 @@ Here's an example of how this comp can be used
         </li>
       </bodypartPairs>
     </li>
-  </comps>
+  </modExtensions>
 ```
