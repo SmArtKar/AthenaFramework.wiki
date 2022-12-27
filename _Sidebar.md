@@ -16,7 +16,7 @@
 * [Damage Amplification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Amplification)
 ***
 ### Hediffs
-* [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Comp)
+* [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
 * [Bomb Hediff Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Bomb-Hediff-Comp)
 * [Remove On Severity Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Remove-On-Severity-Comp)
 * [Renderable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Renderable-Hediffs)
