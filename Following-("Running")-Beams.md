@@ -40,3 +40,74 @@ Here's an XML example of how they could be used in a gun
     </li>
   </verbs>
 ```
+
+You can also do it via an ability comp:
+
+
+```xml
+  <AbilityDef>
+    <verbProperties>
+      <verbClass>AthenaFramework.Verb_ShootRunningBeam</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <warmupTime>1.0</warmupTime>
+      <range>24.9</range>
+      <stopBurstWithoutLos>false</stopBurstWithoutLos>
+      <beamDamageDef>Beam</beamDamageDef>
+      <beamGroundFleckDef>Fleck_BeamBurn</beamGroundFleckDef>
+      <beamFleckChancePerTick>0.32</beamFleckChancePerTick>
+      <beamMoteDef>Mote_GraserBeamBase</beamMoteDef>
+      <beamEndEffecterDef>GraserBeam_End</beamEndEffecterDef>
+      <beamChanceToStartFire>0.85</beamChanceToStartFire>
+      <beamChanceToAttachFire>0.85</beamChanceToAttachFire>
+      <beamFireSizeRange>0.55~0.85</beamFireSizeRange>
+      <beamLineFleckDef>Fleck_BeamSpark</beamLineFleckDef>
+      <beamStartOffset>0.8</beamStartOffset>
+      <beamLineFleckChanceCurve>
+        <points>
+          <li>(0, 0)</li>
+          <li>(0.65, 0.4)</li>
+          <li>(1, 0.75)</li>
+        </points>
+      </beamLineFleckChanceCurve>
+    </verbProperties>
+
+    <comps>
+      <li Class="AthenaFramework.CompProperties_AbilityShootRunningBeam">
+        <burstCount>20</burstCount>
+        <ticksBetweenShots>22</ticksBetweenShots>
+      </li>
+    </comps>
+  </AbilityDef>
+```
+
+Similarly to turret extensions, you could use offsets to position your beam start on the owner
+
+```xml
+    <comps>
+      <li Class="AthenaFramework.CompProperties_AbilityShootRunningBeam">
+        <burstCount>20</burstCount>
+        <ticksBetweenShots>22</ticksBetweenShots>
+        <offsets>
+          <li>(5.0, 0, 0)</li>
+        </offsets>
+      </li>
+    </comps>
+```
+
+Or
+
+```xml
+    <comps>
+      <li Class="AthenaFramework.CompProperties_AbilityShootRunningBeam">
+        <burstCount>20</burstCount>
+        <ticksBetweenShots>22</ticksBetweenShots>
+        <offsets>
+          <li>(5.0, 0, 0)</li>
+          <li>(0, 0, 5.0)</li>
+          <li>(-5.0, 0, 0)</li>
+          <li>(0, 0, -5.0)</li>
+        </offsets>
+      </li>
+    </comps>
+```
+
