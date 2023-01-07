@@ -1,0 +1,28 @@
+``CompProperties_ProjectileTrail`` can be attached to any projectile's ThingDef in order to allow to attach or spawn flecks, motes, effecters and sustainers.
+
+```cs
+public class CompProperties_ProjectileTrail : CompProperties
+    {
+        // Def for flecks that will be continiously spawned
+        public FleckDef trailFleck;
+        // Def for motes that will be continiously spawned
+        public ThingDef trailMote;
+        // Def for effecters that will be continiously spawned
+        public EffecterDef trailEffecter;
+        // Def for an effecter that will be attached to the projectile
+        public EffecterDef projectileEffecter;
+        // Chance curve for spawning effects
+        public SimpleCurve effectSpawnCurve;
+        // Def for a mote that will be attached to the projectile
+        public ThingDef attachedMote;
+        // Offset for the mote above. Rotates with the projectile
+        public Vector3 attachedMoteOffset;
+        // Def for a dual-sided mote that will be attached to the firer and projectile
+        public ThingDef dualMote;
+        // Offsets for the mote above. Offset A is for the projectile side and rotates with the projectile, while offset B is for the firer and doesn't rotate
+        public Vector3 dualMoteOffsetA;
+        public Vector3 dualMoteOffsetB;
+        // Def for a sustainer that will be attached to the projectile
+        public SoundDef sustainer;
+    }
+```
