@@ -1,6 +1,6 @@
 This article is for C# users who wish to use beams in their mods. 
 
-Beams are spawned via static methods of corresponding type - ``BeamActive.CreateBeam`` and ``BeamStatic.CreateBeam`` respectively
+Beams are spawned via static methods of corresponding type - ``Beam.CreateActiveBeam`` and ``Beam.CreateStaticBeam`` respectively
 
 ```cs
 public static Beam CreateActiveBeam(Thing beamStart, Thing beamEnd, ThingDef beamDef, Vector3 startOffset = new Vector3(), Vector3 endOffset = new Vector3()) { }
