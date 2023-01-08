@@ -14,7 +14,7 @@ Here's an example of how it can be added via XML
 ```xml
     <comps>
       <li Class="AthenaFramework.CompProperties_BeamProjectile">
-        <beamType>yourBeamDefName</beamType>
+        <beamDef>yourBeamDefName</beamDef>
       </li>
     </comps>
 ```
