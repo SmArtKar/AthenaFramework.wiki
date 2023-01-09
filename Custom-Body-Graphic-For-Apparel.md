@@ -9,8 +9,10 @@
         public GraphicData headGraphicData = null;
         // If bodygear should ignore bodytype in their texture paths similarly to headgear.
         public bool preventBodytype = true;
-        // If set to a certain bodytype it will force that bodytype onto all apparel that user is wearing
+        // If set to a certain bodytype it will force that bodytype onto all apparel that user is wearing. Overrides bodytypePairs
         public BodyTypeDef forcedBodytype;
+        // List of bodytype pairs that will be swapped. Allows to do stuff like making all fatties into hulks and thins into normals
+        public List<BodytypeSwitch> bodytypePairs;
     }
 ```
 
