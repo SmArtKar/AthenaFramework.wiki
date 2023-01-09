@@ -16,6 +16,18 @@
     }
 ```
 
+By using ``bodytypePairs`` you can selectively change certain bodytypes for cases when you only want certain bodytype sprites for your apparel but don't want to lock it all to one.
+
+```cs
+    public class BodytypeSwitch
+    {
+        // Bodytype that will be switched
+        public BodyTypeDef initialBodytype;
+        // What bodytype are we switching from
+        public BodyTypeDef newBodytype;
+    }
+```
+
 Here's an example of a modified vanilla mechlord suit that always has a hulk bodytype texture
 
 ```xml
