@@ -17,7 +17,6 @@
 ### Projectiles
 * [Projectile Impact Effects](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Impact-Effects)
 * [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
-* [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
 ***
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
