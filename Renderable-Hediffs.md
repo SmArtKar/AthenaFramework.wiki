@@ -63,7 +63,7 @@ When using severity or health based gradients, you'll need to specify gradient c
 ```xml
     <li>
       <position>0.5</position>
-      <color>(255, 128, 0)</color>
+      <color>(1, 0.5, 0)</color>
     </li>
 ```
 
