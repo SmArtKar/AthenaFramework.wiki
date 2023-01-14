@@ -12,7 +12,7 @@
 * [Following ("Running") Beams](https://github.com/SmArtKar/AthenaFramework/wiki/Following-(%22Running%22)-Beams)
 * [Pawn Turret Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Turret-Extensions)
 * [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
-* [Damage Amplification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Amplification)
+* [Damage Modification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Modification)
 ***
 ### Projectiles
 * [Projectile Impact Effects](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Impact-Effects)
