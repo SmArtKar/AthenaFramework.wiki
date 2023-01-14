@@ -1,6 +1,6 @@
 By adding a ``CompProperties_BeamProjectile`` comp you can make your projectile have a beam linking them and their firer. This looks the best on high-speed projectiles as the beam will look unnatural if the firer moves while the projectile is in flight.
 
-Beam def must be have a ``BeamActive`` ``thingClass`` or be a subclass of ``BeamActive``
+Beam def must be have a ``Beam`` ``thingClass`` or be a subclass of a ``Beam``
 
 ```cs
     public class CompProperties_BeamProjectile : CompProperties
