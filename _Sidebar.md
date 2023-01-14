@@ -13,10 +13,10 @@
 * [Pawn Turret Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Turret-Extensions)
 * [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
 * [Damage Amplification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Amplification)
-* [Projectile Effect Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Effect-Extension)
-* [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
 ***
 ### Projectiles
+* [Projectile Impact Effects](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Impact-Effects)
+* [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
 * [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
 ***
 ### Apparel
