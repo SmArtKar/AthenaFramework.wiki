@@ -19,7 +19,7 @@ You can precisely control each layer via ``ApparelGraphicPackage`` objects. Thes
         // When set to true, graphic will change with the owner's bodytype, similarly to apparel
         public bool useBodytype = false;
 
-        // Coloring for the first and second masks respectively. Only firstMask supports gradients
+        // Coloring for the first and second masks respectively
         // In case chosen shader does not support masks, first mask acts as color
         public ApparelPackageColor firstMask = ApparelPackageColor.None;
         public ApparelPackageColor secondMask = ApparelPackageColor.None;
