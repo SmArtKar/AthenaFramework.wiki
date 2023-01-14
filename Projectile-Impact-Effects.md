@@ -1,11 +1,11 @@
-``ProjectileEffectExtension`` mod extension allows projectiles to leave flecks, motes and effecters upon impact.
+``CompProperties_ProjectileImpactEffect`` allows projectiles to leave flecks, motes and effecters upon impact.
 
 ```cs
-    public class ProjectileEffectExtension : DefModExtension
+    public class CompProperties_ProjectileImpactEffect : CompProperties
     {
-        public EffecterDef effecter;
-        public ThingDef mote;
         public FleckDef fleck;
+        public ThingDef mote;
+        public EffecterDef effecter;
     }
 ```
 
@@ -25,11 +25,11 @@ Here's an example of it in use
       <stoppingPower>1</stoppingPower>
       <speed>55</speed>
     </projectile>
-    <modExtensions>
-      <li Class="AthenaFramework.ProjectileEffectExtension">
+    <comps>
+      <li Class="AthenaFramework.CompProperties_ProjectileImpactEffect">
         <fleck>Fleck_BeamBurn</fleck>
         <effecter>DryadEmergeFromCocoon</effecter>
       </li>
-    </modExtensions>
+    </comps>
   </ThingDef>
 ```
