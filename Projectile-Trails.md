@@ -1,8 +1,13 @@
 ``CompProperties_ProjectileTrail`` can be attached to any projectile's ThingDef in order to allow to attach or spawn flecks, motes, effecters and sustainers.
 
 ```cs
-public class CompProperties_ProjectileTrail : CompProperties
+    public class CompProperties_ProjectileTrail : CompProperties
     {
+        public CompProperties_ProjectileTrail()
+        {
+            this.compClass = typeof(ProjectileComp_Trail);
+        }
+
         // Def for flecks that will be continiously spawned
         public FleckDef trailFleck;
         // Def for motes that will be continiously spawned
@@ -11,8 +16,20 @@ public class CompProperties_ProjectileTrail : CompProperties
         public EffecterDef trailEffecter;
         // Def for an effecter that will be attached to the projectile
         public EffecterDef projectileEffecter;
+        // Def for an Athena beam
+        public ThingDef beamDef;
         // Chance curve for spawning effects
-        public SimpleCurve effectSpawnCurve;
+        public SimpleCurve effectSpawnCurve = new SimpleCurve
+        {
+            {
+                new CurvePoint(0f, 0.5f),
+                true
+            },
+            {
+                new CurvePoint(1f, 0.5f),
+                true
+            }
+        };
         // Def for a mote that will be attached to the projectile
         public ThingDef attachedMote;
         // Offset for the mote above. Rotates with the projectile
