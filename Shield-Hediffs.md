@@ -25,12 +25,13 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
         public bool blocksExplosions = true;
         public bool blocksMeleeDamage = false;
 
-        // If the shield should only block particular damage defs or not
-        public List<DamageDef> blockDamageDefs;
-        // What types of stuns the shield should block. If set to false no stuns will be blocked
-        public List<DamageDef> absorbStuns;
-        // How much energy is lost per unit of stun.
-        public float energyPerStunModifier = 0.5f;
+        // List of whitelisted DamageDefs. When set, DamageDefs that are not in this list won't be affected.
+        public List<DamageDef> whitelistedDamageDefs;
+        // List of blacklisted DamageDefs. When set, DamageDefs that are in this list won't be affected.
+        public List<DamageDef> blacklistedDamageDefs;
+
+        // List of DamageInfoPack with additional energy cosumption modifiers and overrides for block types for certain DamageDefs
+        public List<DamageInfoPack> damageInfoPacks;
 
         // What types of damage should cause the shield to instantly shatter
         public List<DamageDef> shatterOn;
@@ -62,7 +63,21 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
         // Whenever the shield should have the vanilla spinning effect. Turn off in case you're using custom asymmetric textures
         public bool spinning = true;
     }
+
+    public struct DamageInfoPack
+    {
+        public DamageDef damageDef;
+        public float energyModifier = 1f;
+
+        public bool blocksRangedDamage = true;
+        public bool blocksExplosions = true;
+        public bool blocksMeleeDamage = false;
+
+        public DamageInfoPack() { }
+    }
 ```
+
+You can adjust block parameters of certain damage types via ``DamageInfoPack``. Consumption modifier of each pack is used along with the default energy modifier, while block settings override the default ones.
 
 Here's an example of a hediff that applies a shield with EMP blocking and a glow mote effect
 
@@ -78,10 +93,10 @@ Here's an example of a hediff that applies a shield with EMP blocking and a glow
         <energyRechargeRate>0.14</energyRechargeRate>
         <resetDelay>3200</resetDelay>
 
-        <absorbStuns>
+        <whitelistedDamageDefs>
           <li>EMP</li>
-        </absorbStuns>
-        <energyPerStunModifier>0</energyPerStunModifier>
+        </whitelistedDamageDefs>
+        <energyPerDamageModifier>0</energyPerDamageModifier>
         <shatterOn /> <!-- This makes shatterOn into an empty list, overriding the default behavior of breaking upon being EMPed -->
 
         <absorbFleck>ExplosionFlash</absorbFleck>
