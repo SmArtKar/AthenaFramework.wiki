@@ -43,7 +43,7 @@ You can choose what enemies or factions you want to deal increased(or decreased)
     }
 ```
 
-Stuns are also affected by these changes (Stun and EMP damage defs)
+Stuns are also affected by these changes (Stun and EMP damage defs).
 You can also use ``incomingModifiers`` and ``incomingDamageMultiplier`` to modify incoming damage. In that case checks are instead applied to the instigator of the damage, be that a pawn, turret, or something else.
 
 If you have more than one def field, then only targets which fit all the criteria will trigger the effect. In case you want to make effects mutually exclusive, you could add a string of your choice to ``excluded`` and whenever one effect with that string activates all other effects won't.
