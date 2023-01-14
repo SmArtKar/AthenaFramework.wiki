@@ -20,7 +20,7 @@
 ***
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
-* [Multi Layered Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel)
+* [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
 ***
 ### Hediffs
 * [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
