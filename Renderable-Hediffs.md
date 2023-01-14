@@ -1,4 +1,4 @@
-``HediffCompProperties_Renderable`` allows you to make your hediffs display a certain graphic or/and a mote on their parent pawn
+``HediffCompProperties_Renderable`` allows you to make your hediffs display a certain graphic or/and a mote on their parent pawn.
 
 ```cs
     public class HediffCompProperties_Renderable : HediffCompProperties
@@ -18,7 +18,53 @@
         public float attachedMoteScale = 1f;
         // If set to true, attached mote will be destroyed after hediff's removal
         public bool destroyMoteOnRemoval = true;
+        // Additional graphic layers with more precise controls. These are drawn on the same layer as pawn by default
+        public List<HediffGraphicPackage> additionalGraphics = new List<HediffGraphicPackage>();
     }
+```
+
+Similarly to multilayered apparel, renderable hediffs allow users to add multiple layers of graphics with flexible settings. Main difference is that hediff graphics allow usage of gradients based on owner's health and hediff's severity. Only ``firstMask`` can be set to use gradients. In order to prevent lag spikes, gradients are dynamically cached with amount of cached graphics being equal to ``gradientVariants``. Increasing this value will provide more smooth transitions at cost of possible lag spikes at high values.
+
+```cs
+    public class HediffGraphicPackage
+    {
+        // Graphic data for this package.
+        public GraphicData graphicData;
+        // List of offsets. Specific for every direction if 4 are specified, else applies to all directions
+        // Y dimension determines layer offset, use negative values to render the texture below the pawn
+        public List<Vector3> offsets;
+
+        // Coloring for the first and second masks respectively. Only firstMask supports gradients
+        // In case chosen shader does not support masks, first mask acts as color
+        public HediffPackageColor firstMask = HediffPackageColor.None;
+        public HediffPackageColor secondMask = HediffPackageColor.None;
+
+        // Gradient points. Requires firstMask to be set to either SeverityGradient or HealthGradient
+        public List<GradientPoint> gradient;
+        // Determines the amount of graphics generated for the gradient. Higher numbers increase RAM usage but provide a smoother transition.
+        public int gradientVariants = 10;
+    }
+
+    public enum HediffPackageColor
+    {
+        None,
+        LabelColor,
+        FactionColor,
+        IdeoColor,
+        FavoriteColor,
+        SkinColor,
+        SeverityGradient,
+        HealthGradient
+    }
+```
+
+When using severity or health based gradients, you'll need to specify gradient colors via ``gradient`` field. Each gradient point contains it's position(with 1 being 100% severity or health) and color
+
+```xml
+    <li>
+      <position>0.5</position>
+      <color>(255, 128, 0)</color>
+    </li>
 ```
 
 Here's an example of a hediff that gives the owner a glow effect mote
