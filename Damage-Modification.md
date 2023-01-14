@@ -1,12 +1,16 @@
-Athena supports damage amplification via ``DamageAmplifierExtension`` mod extension. It can be applied to pawns, any ``Thing`` that deals damage, guns, melee weapons, apparel and hediffs. 
+Athena supports damage modification via ``DamageModifierExtension`` mod extension. It can be applied to pawns, any ``Thing`` that deals damage, guns, melee weapons, apparel and hediffs. 
 
 ```cs
-    public class DamageAmplifierExtension : DefModExtension
+    public class DamageModifierExtension: DefModExtension
     {
-        // List of possible amplification effects
-        public List<AmplificationType> modifiers = new List<AmplificationType>();
-        // Passive damage modifier that's always applied
-        public float damageMultiplier = 1f;
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> outgoingModifiers = new List<DamageModificator>();
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> incomingModifiers = new List<DamageModificator>();
+        // Passive outgoing damage modifier that's always applied
+        public float outgoingDamageMultiplier = 1f;
+        // Passive incoming damage modifier that's always applied
+        public float incomingDamageMultiplier = 1f;
     }
 ```
 
@@ -40,6 +44,7 @@ You can choose what enemies or factions you want to deal increased(or decreased)
 ```
 
 Stuns are also affected by these changes (Stun and EMP damage defs)
+You can also use ``incomingModifiers`` and ``incomingDamageMultiplier`` to modify incoming damage. In that case checks are instead applied to the instigator of the damage, be that a pawn, turret, or something else.
 
 If you have more than one def field, then only targets which fit all the criteria will trigger the effect. In case you want to make effects mutually exclusive, you could add a string of your choice to ``excluded`` and whenever one effect with that string activates all other effects won't.
 
@@ -79,20 +84,28 @@ In case you want to make your own damage amplifying comp, ``CompProperties_Damag
 ```cs
     public class CompProperties_DamageAmplifier: CompProperties
     {
-        // List of possible amplification effects
-        public List<AmplificationType> modifiers = new List<AmplificationType>();
-        // Passive damage modifier that's always applied
-        public float damageMultiplier = 1f;
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> outgoingModifiers = new List<DamageModificator>();
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> incomingModifiers = new List<DamageModificator>();
+        // Passive outgoing damage modifier that's always applied
+        public float outgoingDamageMultiplier = 1f;
+        // Passive incoming damage modifier that's always applied
+        public float incomingDamageMultiplier = 1f;
     }
 ```
 
 ```cs
     public class HediffCompProperties_DamageAmplifier : HediffCompProperties
     {
-        // List of possible amplification effects
-        public List<AmplificationType> modifiers = new List<AmplificationType>();
-        // Passive damage modifier that's always applied
-        public float damageMultiplier = 1f;
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> outgoingModifiers = new List<DamageModificator>();
+        // List of possible modification effects that affect outgoing damage
+        public List<DamageModificator> incomingModifiers = new List<DamageModificator>();
+        // Passive outgoing damage modifier that's always applied
+        public float outgoingDamageMultiplier = 1f;
+        // Passive incoming damage modifier that's always applied
+        public float incomingDamageMultiplier = 1f;
     }
 ```
 
