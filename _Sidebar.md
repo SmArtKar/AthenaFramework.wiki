@@ -17,6 +17,10 @@
 * [Projectile Effect Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Effect-Extension)
 * [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
 ***
+### Apparel
+* [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
+* [Multi Layered Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel)
+***
 ### Hediffs
 * [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
 * [Bomb Hediff Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Bomb-Hediff-Comp)
@@ -27,5 +31,4 @@
 ### Utilities and Misc
 * [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
 * [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
-* [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 ***
