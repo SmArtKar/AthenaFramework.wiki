@@ -3,7 +3,6 @@
 ### Beams
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
 * [Beam Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Extensions)
-* [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
 * [Beam System](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-System)
 * [Beam Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Comps)
 * [Fadeout Beam Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Fadeout-Beam-Comp)
@@ -16,6 +15,9 @@
 * [Damage Amplification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Amplification)
 * [Projectile Effect Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Effect-Extension)
 * [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
+***
+### Projectiles
+* [Beam Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Projectiles)
 ***
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
