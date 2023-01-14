@@ -32,4 +32,5 @@
 ### Utilities and Misc
 * [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
 * [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
+* [Min Prey Body Size](https://github.com/SmArtKar/AthenaFramework/wiki/Min-Prey-Body-Size)
 ***
