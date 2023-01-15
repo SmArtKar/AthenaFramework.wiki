@@ -15,6 +15,7 @@
 * [Damage Modification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Modification)
 ***
 ### Projectiles
+* [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
 * [Projectile Impact Effects](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Impact-Effects)
 * [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
 ***
