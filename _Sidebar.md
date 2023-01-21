@@ -33,7 +33,7 @@
 * [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 ***
-### Interfaces
+### C# Interfaces
 * [IArmored](https://github.com/SmArtKar/AthenaFramework/wiki/IArmored)
 * [IDamageResponse](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageResponse)
 * [IRenderable](https://github.com/SmArtKar/AthenaFramework/wiki/IRenderable)
