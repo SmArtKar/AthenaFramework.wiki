@@ -29,6 +29,9 @@
 * [Remove On Severity Comp](https://github.com/SmArtKar/AthenaFramework/wiki/Remove-On-Severity-Comp)
 * [Renderable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Renderable-Hediffs)
 * [Shield Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Shield-Hediffs)
+* [Armored Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
+* [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
+* [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 ***
 ### Interfaces
 * [IArmored](https://github.com/SmArtKar/AthenaFramework/wiki/IArmored)
