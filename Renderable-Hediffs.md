@@ -18,6 +18,8 @@
         public float attachedMoteScale = 1f;
         // If set to true, attached mote will be destroyed after hediff's removal
         public bool destroyMoteOnRemoval = true;
+        // If this graphic should be rendered only when the pawn is drafted. Overriden by graphic package settings
+        public bool onlyRenderWhenDrafted = false;
         // Additional graphic layers with more precise controls. These are drawn on the same layer as pawn by default
         public List<HediffGraphicPackage> additionalGraphics = new List<HediffGraphicPackage>();
     }
@@ -43,6 +45,9 @@ Similarly to multilayered apparel, renderable hediffs allow users to add multipl
         public List<GradientPoint> gradient;
         // Determines the amount of graphics generated for the gradient. Higher numbers increase RAM usage but provide a smoother transition.
         public int gradientVariants = 10;
+
+        // If this graphic should be rendered only when the pawn is drafted. Overrides the props field
+        public bool onlyRenderWhenDrafted = false;
     }
 
     public enum HediffPackageColor
