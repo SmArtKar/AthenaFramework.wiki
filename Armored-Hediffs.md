@@ -3,11 +3,6 @@
 ```cs
     public class HediffCompProperties_Armored : HediffCompProperties
     {
-        public HediffCompProperties_Armored()
-        {
-            this.compClass = typeof(HediffComp_Armored);
-        }
-
         // List of additional body part groups that are protected aside from the hediff's bodypart
         public List<BodyPartGroupDef> additionalGroups;
         // If the hediff should not only protect the parent part, but also all child parts
