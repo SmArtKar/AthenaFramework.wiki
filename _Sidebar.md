@@ -30,6 +30,12 @@
 * [Renderable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Renderable-Hediffs)
 * [Shield Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Shield-Hediffs)
 ***
+### Interfaces
+* [IArmored](https://github.com/SmArtKar/AthenaFramework/wiki/IArmored)
+* [IDamageResponse](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageResponse)
+* [IRenderable](https://github.com/SmArtKar/AthenaFramework/wiki/IRenderable)
+* [IStageOverride](https://github.com/SmArtKar/AthenaFramework/wiki/IStageOverride)
+***
 ### Utilities and Misc
 * [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
 * [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
