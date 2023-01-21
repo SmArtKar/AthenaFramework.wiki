@@ -1,4 +1,4 @@
-By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shield. Preventing pawns from using ranged weapons isn't supported at the moment.
+By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shield. Preventing pawns from using ranged weapons isn't supported at the moment. In addition to the fields below, shield hediffs can use all the features of normal renderable hediffs
 
 ```cs
     public class HediffCompProperties_Shield : HediffCompProperties_Renderable
