@@ -23,6 +23,10 @@ While ``CompProperties_UseEffectHediffModule`` contains module info
     public class CompProperties_UseEffectHediffModule : CompProperties_Usable
     {
         public ModularHediffGroup moduleData;
+        // If this module can be ejected
+        public bool ejectable = true;
+        // Sound that is played when the module is ejected
+        public SoundDef ejectSound;
         // List of comps that are applied when this module is attached
         public List<HediffCompProperties> comps;
     }
