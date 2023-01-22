@@ -59,9 +59,13 @@ Similarly to multilayered apparel, renderable hediffs allow users to add multipl
         FavoriteColor,
         SkinColor,
         SeverityGradient,
-        HealthGradient
+        HealthGradient,
+        PrimaryColor,
+        SecondaryColor
     }
 ```
+
+If at least one package uses ``PrimaryColor`` or ``SecondaryColor``, the hediff will also have a gizmo that allows the player to choose the desired colors. Use ``SecondaryColor`` only when ``PrimaryColor`` is already in use.
 
 When using severity or health based gradients, you'll need to specify gradient colors via ``gradient`` field. Each gradient point contains it's position(with 1 being 100% severity or health) and color
 
