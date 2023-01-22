@@ -31,6 +31,10 @@ You can precisely control each layer via ``ApparelGraphicPackage`` objects. Thes
         ApparelColor, //Apparel's material color
         FactionColor,
         IdeoColor,
-        FavoriteColor
+        FavoriteColor,
+        PrimaryColor,
+        SecondaryColor
     }
 ```
+
+If at least one package uses ``PrimaryColor`` or ``SecondaryColor``, the apparel will also have a gizmo that allows the player to choose the desired colors. Use ``SecondaryColor`` only when ``PrimaryColor`` is already in use.
