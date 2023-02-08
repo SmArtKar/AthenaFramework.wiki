@@ -1,3 +1,5 @@
+Modular equipment system can allow to make apparel or equipment with exchangeable modules that alter it's stats. It can be used on any ``CompEquippable`` objects
+
 ```cs
     public class CompProperties_Modular : CompProperties
     {
@@ -8,7 +10,7 @@
 
 In order to make a certain thing into a module it needs two comps: CompUsable_Module would allow the part to be installed
 
-``
+```
   <li Class="CompProperties_Usable">
     <compClass>CompUsable_Module</compClass>
   </li>
