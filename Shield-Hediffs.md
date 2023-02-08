@@ -21,6 +21,8 @@ By adding ``HediffCompProperties_Shield`` you can make your hediff apply a shiel
         public bool consumeOverdamage = false;
         // Whenever the shield hediff should be removed upon being broken
         public bool removeOnBreak = false;
+        // If the shield is affected by parent's shield health and recharge speed stats
+        public bool affectedByStats = true;
 
         // Whenever the shield blocks ranged/explosive/melee damage
         public bool blocksRangedDamage = true;
