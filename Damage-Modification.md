@@ -51,7 +51,7 @@ If you have more than one def field, then only targets which fit all the criteri
 Here's an example of two mutually exclusive effects, first of which only triggers against insects with heart attacks and another one that triggers against members of the mechanoid faction.
 ```xml
   <modExtensions>
-    <li Class="AthenaFramework.DamageAmplifierExtension">
+    <li Class="AthenaFramework.DamageModifierExtension">
       <modifiers>
         <li>
           <fleshTypes>
@@ -79,10 +79,10 @@ Here's an example of two mutually exclusive effects, first of which only trigger
 
 ### Information for C# users
 
-In case you want to make your own damage amplifying comp, ``CompProperties_DamageAmplifier`` and ``HediffCompProperties_DamageAmplifier`` exist and can be applied to pawns / turrets / apparel / heddifs. Due to how game saves weapons in ``DamageInfo`` I wasn't able to make them work on guns and melee weapons.
+In case you want to make your own damage amplifying comp, ``CompProperties_DamageModifier`` and ``HediffCompProperties_DamageModifier`` exist and can be applied to pawns / turrets / apparel / heddifs. Due to how game saves weapons in ``DamageInfo`` I wasn't able to make them work on guns and melee weapons.
 
 ```cs
-    public class CompProperties_DamageAmplifier: CompProperties
+    public class CompProperties_DamageModifier: CompProperties
     {
         // List of possible modification effects that affect outgoing damage
         public List<DamageModificator> outgoingModifiers = new List<DamageModificator>();
@@ -92,11 +92,17 @@ In case you want to make your own damage amplifying comp, ``CompProperties_Damag
         public float outgoingDamageMultiplier = 1f;
         // Passive incoming damage modifier that's always applied
         public float incomingDamageMultiplier = 1f;
+        // Whenever the damage modification should be applied on the parent itself
+        public bool workOnParent = true;
+        // Whenever damage modifications should be applied on pawns that equips the parent
+        public bool workOnEquip = true;
+        // Whenever damage modifications should be applied on the parent when it's equipped
+        public bool workWhenEquipped = false;
     }
 ```
 
 ```cs
-    public class HediffCompProperties_DamageAmplifier : HediffCompProperties
+    public class HediffCompProperties_DamageModifier : HediffCompProperties
     {
         // List of possible modification effects that affect outgoing damage
         public List<DamageModificator> outgoingModifiers = new List<DamageModificator>();
@@ -106,6 +112,12 @@ In case you want to make your own damage amplifying comp, ``CompProperties_Damag
         public float outgoingDamageMultiplier = 1f;
         // Passive incoming damage modifier that's always applied
         public float incomingDamageMultiplier = 1f;
+        // Whenever the damage modification should be applied on the parent itself
+        public bool workOnParent = true;
+        // Whenever damage modifications should be applied on pawns that equips the parent
+        public bool workOnEquip = true;
+        // Whenever damage modifications should be applied on the parent when it's equipped
+        public bool workWhenEquipped = false;
     }
 ```
 
