@@ -42,7 +42,7 @@ While ``CompProperties_UseEffectHediffModule`` contains module info
     }
 ```
 
-Installed modules apply their comps to their hediff and can modify stages in order to apply effects. Amount of stages has to either be equal or more than the amount of stages that the hediff contains (1 for cases when the hediff has no stages)
+Installed modules apply their comps to their hediff and can modify stages in order to apply effects. Amount of stages has to either be equal or more than the amount of stages that the hediff contains (1 for cases when the hediff has no stages). Slots can have capacity, limiting the amount of modules that can be installed in them. 
 
 ```cs
     public class ModuleSlotPackage
