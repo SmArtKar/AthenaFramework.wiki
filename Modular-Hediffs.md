@@ -19,15 +19,29 @@ While ``CompProperties_UseEffectHediffModule`` contains module info
 ```cs
     public class CompProperties_UseEffectHediffModule : CompProperties_Usable
     {
-        public ModularHediffGroup moduleData;
+        // List of slot IDs that this module can be installed into
+        public List<string> slotIDs;
+        // Amount of slot capacity that this module takes
+        public float requiredCapacity = 0;
+        // List of IDs that this module is incompatible with
+        public List<string> excludeIDs;
         // If this module can be ejected
         public bool ejectable = true;
+        // Sound that is played when the module is installed
+        public SoundDef installSound;
         // Sound that is played when the module is ejected
         public SoundDef ejectSound;
+        // List of stage modifiers. Has to either be null, empty, a single element or equal to the parent hediff's amount of stages
+        public List<StageOverlay> stageOverlays;
         // List of comps that are applied when this module is attached
         public List<HediffCompProperties> comps;
+        // List of hediffs that are applied to the parent part when this module is attached
+        public List<HediffDef> hediffs;
+        // List of additional graphics that are applied if the parent pawn has an IRenderable that accepts hediff graphic packages linked to it
+        public List<HediffGraphicPackage> additionalGraphics;
     }
 ```
+
 Installed modules apply their comps to their hediff and can modify stages in order to apply effects. Amount of stages has to either be equal or more than the amount of stages that the hediff contains (1 for cases when the hediff has no stages)
 
 ```cs
