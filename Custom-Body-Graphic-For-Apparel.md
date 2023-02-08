@@ -3,14 +3,18 @@
 ```cs
     public class CompProperties_CustomApparelBody : CompProperties
     {
-        // Custom graphic for the wearer's head
-        public GraphicData bodyGraphicData = null;
-        // Custom graphic for the wearer's head
-        public GraphicData headGraphicData = null;
         // If bodygear should ignore bodytype in their texture paths similarly to headgear.
-        public bool preventBodytype = true;
+        public bool preventBodytype = false;
         // If set to a certain bodytype it will force that bodytype onto all apparel that user is wearing. Overrides bodytypePairs
         public BodyTypeDef forcedBodytype;
+        // If the comp should hide the owner's body
+        public bool hideBody = false;
+        // If the comp should hide the owner's head
+        public bool hideHead = false;
+        // If the comp should hide the owner's fur
+        public bool hideFur = false;
+        // If the comp should hide the owner's hair
+        public bool hideHair = false;
         // List of bodytype pairs that will be swapped. Allows to do stuff like making all fatties into hulks and thins into normals
         public List<BodytypeSwitch> bodytypePairs;
     }
