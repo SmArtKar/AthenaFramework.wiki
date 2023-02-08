@@ -1,4 +1,4 @@
-``HediffCompProperties_Armored`` can be used to add armor values to a certain bodypart. Unlike direct stat modification that implants like armorskin use, this would only protect against damage dealt to the hediff's bodypart (and it's children, unless toggled off). Hediff severity can also be used as durability, reducing or increasing it after absorbing damage, similarly to how apparel works.
+``HediffCompProperties_Armored`` can be used to add armor values to a certain bodypart. Unlike direct stat modification that implants like armorskin use, this would only protect against damage dealt to the hediff's bodypart (and it's children, unless toggled off). Hediff severity can also be used as durability, reducing or increasing it after absorbing damage, similarly to how apparel works. ``DamageDefArmor`` function similarly to ``StatModifier``, not requiring ``<li>``
 
 ```cs
     public class HediffCompProperties_Armored : HediffCompProperties
