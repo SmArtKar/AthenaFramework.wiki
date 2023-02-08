@@ -2,7 +2,15 @@ By adding ``CompProperties_AdditionalApparelGraphics`` to your apparel, you can 
 ```cs
     public class CompProperties_AdditionalApparelGraphics : CompProperties
     {
-
+        // Mote attached to the equipment piece
+        public ThingDef attachedMoteDef;
+        // Effecter attached to the equipment piece
+        public EffecterDef attachedEffecterDef;
+        // Offset of the attached mote
+        public Vector3 attachedMoteOffset = new Vector3();
+        // Scale of the attached mote
+        public float attachedMoteScale = 1f;
+        // Additional graphic layers with precis
         // Additional graphic layers with precise controls
         public List<ApparelGraphicPackage> additionalGraphics = new List<ApparelGraphicPackage>();
     }
