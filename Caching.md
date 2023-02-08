@@ -1,4 +1,4 @@
-Since 1.4 update, Athena uses a caching system to improve its performance and flexibility. If you want to "link" any interface object to an object of your choice, you'll need to add your object with an interface to the corresponding cache via AddCache and RemoveCache methods with ID being your thing's ID.
+Since 1.4 update, Athena uses a caching system to improve its performance and flexibility. If you want to "link" any interface object to an object of your choice, you'll need to add your object with an interface to the corresponding cache via AddCache and RemoveCache methods with ID being your thing's ID. Remove must be called whenever the interface object is destroyed to prevent errors from appearing.
 
 ```cs
     public static class AthenaCache
