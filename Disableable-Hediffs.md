@@ -19,4 +19,4 @@ Using ``HediffCompProperties_DisableOnDamage`` you can disable hediffs upon the 
     }
 ```
 
-``replacementDef`` must contain ``HediffCompProperties_HediffRestorer`` comp that acts as a temporary holder. It's also recommended to add ``HediffCompProperties_SeverityPerDay`` to remove the holder hediff after a certain period of time and restore the original.
+``replacementDef`` must contain ``HediffCompProperties_HediffRestorer`` comp that acts as a temporary holder.
