@@ -22,6 +22,9 @@
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 * [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
+* [Modular Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Equipment)
+* [Equipment with Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Perquisite-Hediffs)
+* [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
 ***
 ### Hediffs
 * [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
@@ -32,6 +35,7 @@
 * [Armored Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 * [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Disableable-Hediffs)
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Hediffs)
+* [Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Perquisite-Hediffs)
 ***
 ### C# Interfaces
 * [Caching](https://github.com/SmArtKar/AthenaFramework/wiki/Caching)
@@ -39,6 +43,14 @@
 * [IDamageResponse](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageResponse)
 * [IRenderable](https://github.com/SmArtKar/AthenaFramework/wiki/IRenderable)
 * [IStageOverride](https://github.com/SmArtKar/AthenaFramework/wiki/IStageOverride)
+
+* [IStatModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IStatModifier)
+* [IProjectile](https://github.com/SmArtKar/AthenaFramework/wiki/IProjectile)
+* [IPreventEquip](https://github.com/SmArtKar/AthenaFramework/wiki/IPreventEquip)
+* [IHediffGraphicGiver and IEquippableGraphicGiver](https://github.com/SmArtKar/AthenaFramework/wiki/IHediffGraphicGiver-and-IEquippableGraphicGiver)
+* [IDamageModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageModifier)
+* [IColorSelector](https://github.com/SmArtKar/AthenaFramework/wiki/IColorSelector)
+* [IBodyModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IBodyModifier)
 ***
 ### Utilities and Misc
 * [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
