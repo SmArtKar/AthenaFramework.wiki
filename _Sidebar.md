@@ -43,7 +43,6 @@
 * [IDamageResponse](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageResponse)
 * [IRenderable](https://github.com/SmArtKar/AthenaFramework/wiki/IRenderable)
 * [IStageOverride](https://github.com/SmArtKar/AthenaFramework/wiki/IStageOverride)
-
 * [IStatModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IStatModifier)
 * [IProjectile](https://github.com/SmArtKar/AthenaFramework/wiki/IProjectile)
 * [IPreventEquip](https://github.com/SmArtKar/AthenaFramework/wiki/IPreventEquip)
