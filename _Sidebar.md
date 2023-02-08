@@ -1,5 +1,4 @@
 ### [Home Page](https://github.com/SmArtKar/AthenaFramework/wiki)
-* [Performance](https://github.com/SmArtKar/AthenaFramework/wiki/Performance)
 ***
 ### Beams
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
