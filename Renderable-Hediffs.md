@@ -12,6 +12,8 @@
         public GraphicData graphicData;
         // Mote attached to the hediff
         public ThingDef attachedMoteDef;
+        // Effecter attached to the hediff
+        public EffecterDef attachedEffecterDef;
         // Offset of the attached mote
         public Vector3 attachedMoteOffset = new Vector3();
         // Scale of the attached mote
