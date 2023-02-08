@@ -46,7 +46,7 @@
 * [IStatModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IStatModifier)
 * [IProjectile](https://github.com/SmArtKar/AthenaFramework/wiki/IProjectile)
 * [IPreventEquip](https://github.com/SmArtKar/AthenaFramework/wiki/IPreventEquip)
-* [IGraphicGivers](https://github.com/SmArtKar/AthenaFramework/wiki/IHediffGraphicGiver-and-IEquippableGraphicGiver)
+* [IHediffGraphicGiver and IEquippableGraphicGiver](https://github.com/SmArtKar/AthenaFramework/wiki/IHediffGraphicGiver-and-IEquippableGraphicGiver)
 * [IDamageModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageModifier)
 * [IColorSelector](https://github.com/SmArtKar/AthenaFramework/wiki/IColorSelector)
 * [IBodyModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IBodyModifier)
