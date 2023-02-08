@@ -1,4 +1,5 @@
 ### [Home Page](https://github.com/SmArtKar/AthenaFramework/wiki)
+* [Performance](https://github.com/SmArtKar/AthenaFramework/wiki/Performance)
 ***
 ### Beams
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
@@ -34,6 +35,7 @@
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Hediffs)
 ***
 ### C# Interfaces
+* [Caching](https://github.com/SmArtKar/AthenaFramework/wiki/Caching)
 * [IArmored](https://github.com/SmArtKar/AthenaFramework/wiki/IArmored)
 * [IDamageResponse](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageResponse)
 * [IRenderable](https://github.com/SmArtKar/AthenaFramework/wiki/IRenderable)
