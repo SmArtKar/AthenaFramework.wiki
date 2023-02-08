@@ -3,11 +3,8 @@
 ```cs
     public class HediffCompProperties_Modular : HediffCompProperties
     {
-        // IDs of modules that can be inserted into this hediff. A module can be inserted if it has at least one matching ID
-        public List<string> moduleIDs = new List<string>();
-
-        // List of groups that are active when none of the inserted modules have overlapping IDs
-        public List<ModularHediffGroup> defaultGroups = new List<ModularHediffGroup>();
+        // List of open slots
+        public List<ModuleSlotPackage> slots = new List<ModuleSlotPackage>();
     }
 ```
 
@@ -34,14 +31,12 @@ While ``CompProperties_UseEffectHediffModule`` contains module info
 Installed modules apply their comps to their hediff and can modify stages in order to apply effects. Amount of stages has to either be equal or more than the amount of stages that the hediff contains (1 for cases when the hediff has no stages)
 
 ```cs
-    public class ModularHediffGroup
+    public class ModuleSlotPackage
     {
-        // List of module IDs. Modules with overlapping IDs conflict and can't be installed together
-        // Can be installed into any hediff that has at least one ID from this field
-        public List<string> moduleIDs = new List<string>();
-
-        // Stats that this group modifies
-        public List<StageOverlay> modifiedStages = new List<StageOverlay>();
+        public string slotID;
+        public string slotName = "Undefined";
+        // -1 means unlimited capacity
+        public float capacity = -1f;
     }
 ```
 
