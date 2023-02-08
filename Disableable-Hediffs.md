@@ -10,6 +10,12 @@ Using ``HediffCompProperties_DisableOnDamage`` you can disable hediffs upon the 
         // White and black lists for damageDefs. Defaults to all damage defs
         public List<DamageDef> damageDefWhitelist;
         public List<DamageDef> damageDefBlacklist;
+        // After what time the hediff should be reenabled. When set to -1, parent hediff will only be reenabled when the replacement hediff is disabled
+        public int disabledDurationTicks = -1;
+        // When set to true, disabled duration will be increased even when the hediff is already disabled
+        public bool increaseDisabledDuration = true;
+        // When set, disabledDurationTicks will be replaced by values from this curve with X being the amount of damage dealt
+        public SimpleCurve durationScaling;
     }
 ```
 
