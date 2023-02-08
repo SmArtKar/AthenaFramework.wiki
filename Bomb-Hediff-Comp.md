@@ -15,6 +15,10 @@ You can add a comp to your hediffs to create an explosion upon their removal(inc
         public bool gasExplosion = false;
         // You can set this to whatever type of gas you want. ToxGas will require user to have biotech installed.
         public GasType gasType;
+        // Amount of damage dealt by the explosion
+        public int damageAmount = -1;
+        // Armor penetration of the explosion
+        public float armorPenetration = -1f;
     }
 ```
 
