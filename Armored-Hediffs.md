@@ -15,6 +15,8 @@
         public float durabilityCoeff = 0.25f;
         // List of armor stats
         public List<StatModifier> armorStats = new List<StatModifier>();
+        // List of armor per damageDefs
+        public List<DamageDefArmor> defArmors = new List<DamageDefArmor>();
     }
 
     public enum HediffDurability
