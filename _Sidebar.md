@@ -12,6 +12,7 @@
 * [Following ("Running") Beams](https://github.com/SmArtKar/AthenaFramework/wiki/Following-(%22Running%22)-Beams)
 * [Pawn Turret Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Turret-Extensions)
 * [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
+* [Reloadable Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Reloadable-Abilities)
 * [Damage Modification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Modification)
 ***
 ### Projectiles
@@ -36,6 +37,7 @@
 * [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Disableable-Hediffs)
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Hediffs)
 * [Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Perquisite-Hediffs)
+* [Singular Hediff Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Singular-Hediff-Abilities)
 ***
 ### C# Interfaces
 * [Caching](https://github.com/SmArtKar/AthenaFramework/wiki/Caching)
