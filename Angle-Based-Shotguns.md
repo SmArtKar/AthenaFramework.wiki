@@ -2,6 +2,8 @@ Athena allows modders to make angle-based shotguns that deal AOE damage instead 
 
 To turn your shotgun angular you'll need to add ``AthenaFramework.AngularShotgunExtension`` to your gun's mod extensions
 
+**Angle-based shotguns no longer have a ``downedHitChance`` field and now use vanilla calculations**
+
 ```cs
     public class AngularShotgunExtension : DefModExtension
     {
@@ -9,9 +11,6 @@ To turn your shotgun angular you'll need to add ``AthenaFramework.AngularShotgun
         public int pelletCount;
         // Angle betweet fired pellets
         public float pelletAngle;
-        // Chance for a pellet to hit a downed target when passing through a tile with one
-        public float downedHitChance = 0.20f;
-    }
 ``` 
 
 After that you'll need to change ``Verb_Shoot`` to ``AthenaFramework.Verb_ShootAngularShotgun`` and it should be done
@@ -56,7 +55,6 @@ Here's an example of a modified vanilla pump shotgun that uses angle-based shotg
       <li Class="AthenaFramework.AngularShotgunExtension">
         <pelletCount>13</pelletCount>
         <pelletAngle>3</pelletAngle>
-        <downedHitChance>0.2</downedHitChance>
       </li>
     </modExtensions>
   </ThingDef>
@@ -72,7 +70,5 @@ In case you want to have shotgun-style abilities, you could use ``CompProperties
         public int pelletCount;
         // Angle betweet fired pellets
         public float pelletAngle;
-        // Chance for a pellet to hit a downed target when passing through a tile with one
-        public float downedHitChance = 0.20f;
     }
 ```
