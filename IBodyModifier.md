@@ -15,6 +15,8 @@
 
         public abstract bool CustomBodytype(ref BodyTypeDef bodyType);
 
+        public abstract void FurMat(Rot4 facing, bool portrait, bool cached, ref Material furMat);
+
         // Must be added to AthenaCache.bodyCache to work
         // AthenaCache.AddCache(this, AthenaCache.bodyCache, pawn.thingIDNumber)
     }
