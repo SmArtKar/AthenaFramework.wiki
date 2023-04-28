@@ -11,6 +11,7 @@ To turn your shotgun angular you'll need to add ``AthenaFramework.AngularShotgun
         public int pelletCount;
         // Angle betweet fired pellets
         public float pelletAngle;
+    }
 ``` 
 
 After that you'll need to change ``Verb_Shoot`` to ``AthenaFramework.Verb_ShootAngularShotgun`` and it should be done
