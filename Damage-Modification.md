@@ -77,9 +77,9 @@ Here's an example of two mutually exclusive effects, first of which only trigger
   </modExtensions>
 ```
 
-### Information for C# users
+There are also ``CompProperties_DamageModifier`` and ``HediffCompProperties_DamageModifier`` comps which can be used for additional features such as detailed equipment effects controls (in case you want your equipment's protection only apply to itself and not the wearer, for example) and incoming/outgoing damage scaling with hediff's severity.
 
-In case you want to make your own damage amplifying comp, ``CompProperties_DamageModifier`` and ``HediffCompProperties_DamageModifier`` exist and can be applied to pawns / turrets / apparel / heddifs. Due to how game saves weapons in ``DamageInfo`` I wasn't able to make them work on guns and melee weapons.
+**Due to how game saves weapons in DamageInfo I wasn't able to make them work on guns and melee weapons**
 
 ```cs
     public class CompProperties_DamageModifier: CompProperties
@@ -112,12 +112,9 @@ In case you want to make your own damage amplifying comp, ``CompProperties_Damag
         public float outgoingDamageMultiplier = 1f;
         // Passive incoming damage modifier that's always applied
         public float incomingDamageMultiplier = 1f;
-        // Whenever the damage modification should be applied on the parent itself
-        public bool workOnParent = true;
-        // Whenever damage modifications should be applied on pawns that equips the parent
-        public bool workOnEquip = true;
-        // Whenever damage modifications should be applied on the parent when it's equipped
-        public bool workWhenEquipped = false;
+        // Curves for outgoing and incoming damage multiplication based on hediff's severity
+        public SimpleCurve outgoingDamageCurve;
+        public SimpleCurve incomingDamageCurve;
     }
 ```
 
