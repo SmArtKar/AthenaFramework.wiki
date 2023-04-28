@@ -5,7 +5,7 @@
     {
         public HediffDef givenHediff;
 
-        // When set, hediff's severity will be adjusted by damage amount multiplied by this number
+        // When set, hediff's severity will be adjusted by damage amount multiplied by this number. Else, severity is simply set to 1
         public float? severityPerDamage;
         // If hediff should be applied to the damaged bodypart or to the whole body
         public bool applyToBodypart = false;
