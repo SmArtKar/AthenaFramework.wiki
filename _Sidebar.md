@@ -17,6 +17,7 @@
 * [Advanced Tools](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Tools)
 * [Shockwave Attacks](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Attacks)
 * [Miniguns](https://github.com/SmArtKar/AthenaFramework/wiki/Miniguns)
+* [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
 ***
 ### Projectiles
 * [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
