@@ -25,6 +25,7 @@
 * [Projectile Trails](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Trails)
 * [Bouncy Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Bouncy-Projectiles)
 * [Spawner Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Spawner-Projectiles)
+* [Roof Collapse Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Roof-Collapse-Projectiles)
 ***
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
