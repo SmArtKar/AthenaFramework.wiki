@@ -3,6 +3,6 @@
 ```cs
     public class CompProperties_ProjectileRoofCollapse : CompProperties
     {
-        public float collaseRange = 2.9f;
+        public float collapseRange = 2.9f;
     }
 ```
