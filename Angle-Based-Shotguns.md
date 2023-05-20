@@ -11,6 +11,8 @@ To turn your shotgun angular you'll need to add ``AthenaFramework.AngularShotgun
         public int pelletCount;
         // Angle betweet fired pellets
         public float pelletAngle;
+        // Randomly adjusts every pellet's fire angle up to this value
+        public float pelletRandomSpread = 0f;
     }
 ``` 
 
@@ -71,5 +73,7 @@ In case you want to have shotgun-style abilities, you could use ``CompProperties
         public int pelletCount;
         // Angle betweet fired pellets
         public float pelletAngle;
+        // Randomly adjusts every pellet's fire angle up to this value
+        public float pelletRandomSpread = 0f;
     }
 ```
