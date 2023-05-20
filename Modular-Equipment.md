@@ -13,6 +13,7 @@ In order to make a certain thing into a module it needs two comps: CompUsable_Mo
 ```
   <li Class="CompProperties_Usable">
     <compClass>AthenaFramework.CompUsable_Module</compClass>
+    <useJob>Athena_InstallModule</useJob>
   </li>
 ```
 
