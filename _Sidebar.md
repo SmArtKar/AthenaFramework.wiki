@@ -18,6 +18,7 @@
 * [Shockwave Attacks](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Attacks)
 * [Miniguns](https://github.com/SmArtKar/AthenaFramework/wiki/Miniguns)
 * [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
+* [Elite Shot](https://github.com/SmArtKar/AthenaFramework/wiki/Elite-Shot)
 ***
 ### Projectiles
 * [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
@@ -26,6 +27,7 @@
 * [Bouncy Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Bouncy-Projectiles)
 * [Spawner Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Spawner-Projectiles)
 * [Roof Collapse Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Roof-Collapse-Projectiles)
+* [Scattershot Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Scattershot-Projectiles)
 ***
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
