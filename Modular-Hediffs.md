@@ -13,6 +13,7 @@ In order to make a certain thing into an implant module it needs two comps:
 ```xml
   <li Class="CompProperties_Usable">
     <compClass>AthenaFramework.CompUsable_HediffModule</compClass>
+    <useJob>Athena_InstallModule</useJob>
   </li>
 ```
 While ``CompProperties_UseEffectHediffModule`` contains module info
