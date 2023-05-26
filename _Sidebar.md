@@ -1,5 +1,13 @@
 ### [Home Page](https://github.com/SmArtKar/AthenaFramework/wiki)
 ***
+### Utilities and Misc
+* [Stats](https://github.com/SmArtKar/AthenaFramework/wiki/Stats)
+* [Gene Templates](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-Templates)
+* [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
+* [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
+* [Min Prey Body Size](https://github.com/SmArtKar/AthenaFramework/wiki/Min-Prey-Body-Size)
+* [Modular Things](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Equipment)
+***
 ### Beams
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
 * [Beam Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-Extensions)
@@ -32,7 +40,6 @@
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 * [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
-* [Modular Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Equipment)
 * [Equipment with Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Perquisite-Hediffs)
 * [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
 ***
@@ -62,11 +69,4 @@
 * [IDamageModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IDamageModifier)
 * [IColorSelector](https://github.com/SmArtKar/AthenaFramework/wiki/IColorSelector)
 * [IBodyModifier](https://github.com/SmArtKar/AthenaFramework/wiki/IBodyModifier)
-***
-### Utilities and Misc
-* [Stats](https://github.com/SmArtKar/AthenaFramework/wiki/Stats)
-* [Gene Templates](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-Templates)
-* [Pawn Group Utility](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Group-Utility)
-* [Under Group Combat Pressure Think Node](https://github.com/SmArtKar/AthenaFramework/wiki/Under-Group-Combat-Pressure-Think-Node)
-* [Min Prey Body Size](https://github.com/SmArtKar/AthenaFramework/wiki/Min-Prey-Body-Size)
 ***
