@@ -40,7 +40,7 @@
 ### Apparel
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 * [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
-* [Equipment with Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Perquisite-Hediffs)
+* [Equipment with Prerequisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Perquisite-Hediffs)
 * [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
 ***
 ### Hediffs
@@ -52,7 +52,7 @@
 * [Armored Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 * [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Disableable-Hediffs)
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Hediffs)
-* [Perquisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Perquisite-Hediffs)
+* [Prerequisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Perquisite-Hediffs)
 * [Singular Hediff Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Singular-Hediff-Abilities)
 * [Hediff On Damage](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-On-Damage)
 ***
