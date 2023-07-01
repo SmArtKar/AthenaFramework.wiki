@@ -37,11 +37,13 @@
 * [Roof Collapse Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Roof-Collapse-Projectiles)
 * [Scattershot Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/Scattershot-Projectiles)
 ***
-### Apparel
+### Apparel and Equipment
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 * [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
 * [Equipment with Prerequisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Prerequisite-Hediffs)
 * [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
+* [Gene-based Apparel Textures](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-based-Apparel-Textures)
+* [Gene Locked Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-Locked-Equipment)
 ***
 ### Hediffs
 * [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
