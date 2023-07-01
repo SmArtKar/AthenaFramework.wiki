@@ -1,4 +1,4 @@
-``Verb_EliteShot`` makes it so that every ``X`` shot uses a different projectile. To use it, equipment with the verb must have an ``EliteShotExtension``
+``Verb_EliteShot`` makes it so that every ``X`` shot uses a different projectile. To use it, equipment or hediff with the verb must have an ``EliteShotExtension``
 
 ```cs
     public class EliteShotExtension : DefModExtension
