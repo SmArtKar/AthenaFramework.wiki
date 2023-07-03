@@ -4,6 +4,5 @@
     public class CompProperties_BeamFadeout : CompProperties
     {
         public int fadeoutTicks = 10;
-        public ThingDef beamDef;
     }
 ```
