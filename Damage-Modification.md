@@ -28,6 +28,8 @@ You can choose what enemies or factions you want to deal increased(or decreased)
         public List<HediffDef> hediffDefs;
         // Faction that's required to trigger the effect
         public FactionDef factionDef;
+        // List of genes that are would trigger the effect
+        public List<GeneDef> geneDefs;
         // List of mutually exclusive effects. If any effect with a common element in this field has been applied, this effect won't apply
         public List<string> excluded;
         // Same as above, but applies to all damage amplification from this pawn/object, it's apparel, it's hediffs, etc. Does not intercept with excluded.
