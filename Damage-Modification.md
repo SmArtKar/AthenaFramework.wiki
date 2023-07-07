@@ -16,7 +16,7 @@ Athena supports damage modification via ``DamageModifierExtension`` mod extensio
 
 You can choose what enemies or factions you want to deal increased(or decreased) damage to via ``AmplificationType`` objects:
 ```cs
-    public class AmplificationType
+    public class DamageModificator
     {
         // List of FleshTypeDefs that are required to trigger the effect
         public List<FleshTypeDef> fleshTypes;
