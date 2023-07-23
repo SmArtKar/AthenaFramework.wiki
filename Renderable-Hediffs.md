@@ -10,6 +10,8 @@
 
         // Displayed graphic
         public GraphicData graphicData;
+        // Altitude for graphic rendering
+        public AltitudeLayer altitude = AltitudeLayer.MoteOverhead;
         // Mote attached to the hediff
         public ThingDef attachedMoteDef;
         // Effecter attached to the hediff
