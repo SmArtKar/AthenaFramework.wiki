@@ -5,6 +5,8 @@ Similarly to disableable hediffs, ``replacementDef`` must contain ``HediffCompPr
     public class HediffCompProperties_PrerequisiteHediff : HediffCompProperties
     {
         public List<HediffDef> prerequisites;
+        // List of genes that the pawn should have for the item to be equipped
+        public List<GeneDef> genePrerequisites;
         // If hediff can be implanted without prerequisites
         public bool applyWithoutPrerequisites = false;
         // Wherever prerequisite hediffs must be located on the same bodypart
