@@ -55,7 +55,7 @@
 * [Armored Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Armored-Hediffs)
 * [Disableable Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Disableable-Hediffs)
 * [Modular Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Hediffs)
-* [Prerequisite Hediffs](https://github.com/SmArtKar/AthenaFramework/wiki/Prerequisite-Hediffs)
+* [Hediffs with Prerequisites](https://github.com/SmArtKar/AthenaFramework/wiki/Hediffs-with-Prerequisites)
 * [Singular Hediff Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Singular-Hediff-Abilities)
 * [Hediff On Damage](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-On-Damage)
 ***
