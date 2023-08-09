@@ -60,6 +60,7 @@
 * [Hediffs with Prerequisites](https://github.com/SmArtKar/AthenaFramework/wiki/Hediffs-with-Prerequisites)
 * [Singular Hediff Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Singular-Hediff-Abilities)
 * [Hediff On Damage](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-On-Damage)
+* [Additional Hediff Graphics Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Hediff-Graphics-Comps)
 ***
 ### C# Interfaces
 * [Caching](https://github.com/SmArtKar/AthenaFramework/wiki/Caching)
