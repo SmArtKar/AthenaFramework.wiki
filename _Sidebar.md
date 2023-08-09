@@ -46,6 +46,7 @@
 * [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
 * [Gene-based Apparel Textures](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-based-Apparel-Textures)
 * [Gene Locked Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-Locked-Equipment)
+* [Additional Apparel Graphics Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Apparel-Graphics-Comps)
 ***
 ### Hediffs
 * [Hediff Giver Extension](https://github.com/SmArtKar/AthenaFramework/wiki/Hediff-Giver-Extension)
