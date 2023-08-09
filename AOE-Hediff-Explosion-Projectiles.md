@@ -11,5 +11,13 @@ Radius, hediff def and hediff severity can be specified via a ``HediffProjectile
         public float initialSeverity = 1f;
         // Severity that is added to pawns that already had the hediff
         public float addedSeverity;
+
+        public FleckDef tileFleck;
+        public ThingDef tileMote;
+        public EffecterDef tileEffecter;
+
+        public FleckDef pawnFleck;
+        public ThingDef pawnMote;
+        public EffecterDef pawnEffecter;
     }
 ```
