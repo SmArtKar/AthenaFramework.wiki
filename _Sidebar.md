@@ -28,6 +28,7 @@
 * [Miniguns](https://github.com/SmArtKar/AthenaFramework/wiki/Miniguns)
 * [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
 * [Elite Shot](https://github.com/SmArtKar/AthenaFramework/wiki/Elite-Shot)
+* [AOE Hediff Explosion Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/AOE-Hediff-Explosion-Projectiles)
 ***
 ### Projectiles
 * [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
