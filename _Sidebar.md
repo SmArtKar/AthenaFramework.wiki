@@ -20,15 +20,18 @@
 * [Angle Based Shotguns](https://github.com/SmArtKar/AthenaFramework/wiki/Angle-Based-Shotguns)
 * [Following ("Running") Beams](https://github.com/SmArtKar/AthenaFramework/wiki/Following-(%22Running%22)-Beams)
 * [Pawn Turret Extensions](https://github.com/SmArtKar/AthenaFramework/wiki/Pawn-Turret-Extensions)
-* [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
-* [Reloadable Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Reloadable-Abilities)
 * [Damage Modification](https://github.com/SmArtKar/AthenaFramework/wiki/Damage-Modification)
 * [Advanced Tools](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Tools)
 * [Shockwave Attacks](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Attacks)
 * [Miniguns](https://github.com/SmArtKar/AthenaFramework/wiki/Miniguns)
-* [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
 * [Elite Shot](https://github.com/SmArtKar/AthenaFramework/wiki/Elite-Shot)
 * [AOE Hediff Explosion Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/AOE-Hediff-Explosion-Projectiles)
+***
+### Abilities
+* [Scatter Things Ability](https://github.com/SmArtKar/AthenaFramework/wiki/Scatter-Things-Ability)
+* [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
+* [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
+* [Reloadable Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Reloadable-Abilities)
 ***
 ### Projectiles
 * [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
