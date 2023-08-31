@@ -52,6 +52,9 @@ Similarly to multilayered apparel, renderable hediffs allow users to add multipl
 
         // If this graphic should be rendered only when the pawn is drafted. Overrides the props field
         public bool onlyRenderWhenDrafted = false;
+
+        // If this graphic adds owner's bodytype (if such exists) to its path, similarly to apparel
+        public bool useBodytype = false;
     }
 
     public enum HediffPackageColor
@@ -62,14 +65,18 @@ Similarly to multilayered apparel, renderable hediffs allow users to add multipl
         IdeoColor,
         FavoriteColor,
         SkinColor,
+        PrimaryColor,
+        SecondaryColor,
+        ParentColor,
         SeverityGradient,
         HealthGradient,
-        PrimaryColor,
-        SecondaryColor
+        ParentGradient,
     }
 ```
 
 If at least one package uses ``PrimaryColor`` or ``SecondaryColor``, the hediff will also have a gizmo that allows the player to choose the desired colors. Use ``SecondaryColor`` only when ``PrimaryColor`` is already in use.
+
+``ParentColor`` and ``ParentGradient`` only work when the package is on certain comps, for example - using ``ParentGradient`` on a shield comp will use shield's HP in percentage (0 - 1.0) as gradient value
 
 When using severity or health based gradients, you'll need to specify gradient colors via ``gradient`` field. Each gradient point contains it's position(with 1 being 100% severity or health) and color
 
