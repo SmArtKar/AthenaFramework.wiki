@@ -54,7 +54,7 @@ Here's an example of two mutually exclusive effects, first of which only trigger
 ```xml
   <modExtensions>
     <li Class="AthenaFramework.DamageModifierExtension">
-      <modifiers>
+      <outgoingModifiers>
         <li>
           <fleshTypes>
             <li>Insectoid</li>
@@ -74,7 +74,7 @@ Here's an example of two mutually exclusive effects, first of which only trigger
           </excluded>
           <modifier>3.2</modifier>
         </li>
-      </modifiers>
+      </outgoingModifiers>
     </li>
   </modExtensions>
 ```
