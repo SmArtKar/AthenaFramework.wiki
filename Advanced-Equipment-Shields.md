@@ -1,4 +1,4 @@
-Advanced equipment shields work in a similar fashion to hediff shields. Info on ``damageInfoPack``s can be found in hediff shield documentation. They inherit all features of ``CompProperties_AdditionalApparelGraphics`` (multi layered apparel graphics) and more info regarding their rendering can be found in that comp documentation. ``ParentColor`` and ``ParentGradient`` mask types in additional graphic packages use shield's percentage of remaining health, allowing you to color them based on how much HP they have left.
+Advanced equipment shields work in a similar fashion to hediff shields. Info on ``damageInfoPack``s can be found in hediff shield documentation. They inherit all features of ``CompProperties_AdditionalApparelGraphics`` (multi layered apparel graphics) and more info regarding their rendering can be found in that comp documentation. ``ParentGradient`` mask types in additional graphic packages use shield's percentage of remaining health, allowing you to color them based on how much HP they have left.
 
 ```cs
     public class CompProperties_ShieldEquipment : CompProperties_AdditionalApparelGraphics
