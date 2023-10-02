@@ -45,6 +45,7 @@
 ### Apparel and Equipment
 * [Custom Body Graphic For Apparel](https://github.com/SmArtKar/AthenaFramework/wiki/Custom-Body-Graphic-For-Apparel)
 * [Multi Layered Apparel Graphics](https://github.com/SmArtKar/AthenaFramework/wiki/Multi-Layered-Apparel-Graphics)
+* [Advanced Equipment Shields](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Equipment-Shields)
 * [Equipment with Prerequisites](https://github.com/SmArtKar/AthenaFramework/wiki/Equipment-with-Prerequisites)
 * [Advanced Armor](https://github.com/SmArtKar/AthenaFramework/wiki/Advanced-Armor)
 * [Gene-based Apparel Textures](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-based-Apparel-Textures)
