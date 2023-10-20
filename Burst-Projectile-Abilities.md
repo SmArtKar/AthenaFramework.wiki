@@ -6,5 +6,6 @@ Vanilla projectile launch comp doesn't support burst shots, but you could use At
         public ThingDef projectileDef;
         public int burstCount = 1;
         public int ticksBetweenShots = 5;
+        public SoundDef firingSound;
     }
 ```
