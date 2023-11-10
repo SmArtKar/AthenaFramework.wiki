@@ -7,6 +7,8 @@
         public bool preventBodytype = false;
         // If set to a certain bodytype it will force that bodytype onto all apparel that user is wearing. Overrides bodytypePairs
         public BodyTypeDef forcedBodytype;
+        // Same as forcedBodytype, but for the head
+        public HeadTypeDef forcedHeadtype;
         // If the comp should hide the owner's body
         public bool hideBody = false;
         // If the comp should hide the owner's head
@@ -17,18 +19,29 @@
         public bool hideHair = false;
         // List of bodytype pairs that will be swapped. Allows to do stuff like making all fatties into hulks and thins into normals
         public List<BodytypeSwitch> bodytypePairs;
+        // Same as bodytypePairs but for heads
+        public List<HeadtypeSwitch> headtypePairs;
     }
 ```
 
 By using ``bodytypePairs`` you can selectively change certain bodytypes for cases when you only want certain bodytype sprites for your apparel but don't want to lock it all to one.
+Same can be done for headtypes using headtypePairs.
 
 ```cs
-    public class BodytypeSwitch
+    public struct BodytypeSwitch
     {
         // Bodytype that will be switched
         public BodyTypeDef initialBodytype;
-        // What bodytype are we switching from
+        // What bodytype are we switching to
         public BodyTypeDef newBodytype;
+    }
+
+    public struct HeadtypeSwitch
+    {
+        // Headtype that will be switched
+        public HeadTypeDef initialHeadtype;
+        // What headtype are we switching to
+        public HeadTypeDef newHeadtype;
     }
 ```
 
