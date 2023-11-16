@@ -3,12 +3,7 @@
 ```cs
     public class HediffCompProperties_Renderable : HediffCompProperties
     {
-        public HediffCompProperties_Renderable()
-        {
-            this.compClass = typeof(HediffComp_Renderable);
-        }
-
-        // Displayed graphic
+        // Displayed graphic. This graphic is drawn above the pawn at MoteOverhead altitude layer by default
         public GraphicData graphicData;
         // Altitude for graphic rendering
         public AltitudeLayer altitude = AltitudeLayer.MoteOverhead;
@@ -22,10 +17,17 @@
         public float attachedMoteScale = 1f;
         // If set to true, attached mote will be destroyed after hediff's removal
         public bool destroyMoteOnRemoval = true;
-        // If this graphic should be rendered only when the pawn is drafted. Overriden by graphic package settings
+        // If this graphic should be rendered only when the pawn is drafted. Overridden by graphic package settings
         public bool onlyRenderWhenDrafted = false;
         // Additional graphic layers with more precise controls. These are drawn on the same layer as pawn by default
         public List<HediffGraphicPackage> additionalGraphics = new List<HediffGraphicPackage>();
+
+        // If any packages use primary/secondary color picker fields, these fields determine hediff's initial primary/secondary colors
+        public ColorPackageGenerator primaryGenerator = ColorPackageGenerator.Default;
+        public ColorPackageGenerator secondaryGenerator = ColorPackageGenerator.Default;
+        // Default colors in case generator(s) is set to none
+        public Color defaultPrimary = Color.white;
+        public Color defaultSecondary = Color.white;
     }
 ```
 
@@ -75,6 +77,21 @@ Similarly to multilayered apparel, renderable hediffs allow users to add multipl
 ```
 
 If at least one package uses ``PrimaryColor`` or ``SecondaryColor``, the hediff will also have a gizmo that allows the player to choose the desired colors. Use ``SecondaryColor`` only when ``PrimaryColor`` is already in use.
+
+If any packages use primary or secondary colors, ``primaryGenerator`` and ``secondaryGenerator`` can be set to any number of flags from ``ColorPackageGenerator`` (example: ``<primaryGenerator>Favorite, Faction, Default</primaryGenerator>``) to control which colors are picked when a hediff is created.
+
+```cs
+    public enum ColorPackageGenerator
+    {
+        // If multiple flags are selected at the same time, pawn generation flags take priority over others
+        Default = 1, // Default to pre-selected color
+        Faction = 2, // If generated on a pawn, use their faction color. Also uses faction color if apparel itself is assigned a faction
+        Ideology = 4, // If generated on a pawn, use their ideology color
+        Favorite = 8, // If generated on a pawn, default to their favorite color
+        Random = 16, // Default to a random color
+        White = 32, // Defaults to white
+    }
+```
 
 ``ParentColor`` and ``ParentGradient`` only work when the package is on certain comps, for example - using ``ParentGradient`` on a shield comp will use shield's HP in percentage (0 - 1.0) as gradient value
 
