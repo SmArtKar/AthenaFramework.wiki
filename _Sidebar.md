@@ -26,6 +26,7 @@
 * [Miniguns](https://github.com/SmArtKar/AthenaFramework/wiki/Miniguns)
 * [Elite Shot](https://github.com/SmArtKar/AthenaFramework/wiki/Elite-Shot)
 * [AOE Hediff Explosion Projectiles](https://github.com/SmArtKar/AthenaFramework/wiki/AOE-Hediff-Explosion-Projectiles)
+* [Frag Grenades](https://github.com/SmArtKar/AthenaFramework/wiki/Frag-Grenades)
 ***
 ### Abilities
 * [Scatter Things Ability](https://github.com/SmArtKar/AthenaFramework/wiki/Scatter-Things-Ability)
