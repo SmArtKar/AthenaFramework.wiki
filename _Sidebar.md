@@ -33,6 +33,7 @@
 * [Abilities on Equipment](https://github.com/SmArtKar/AthenaFramework/wiki/Abilities-on-Equipment)
 * [Burst Projectile Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Burst-Projectile-Abilities)
 * [Reloadable Abilities](https://github.com/SmArtKar/AthenaFramework/wiki/Reloadable-Abilities)
+* [Shockwave Ability](https://github.com/SmArtKar/AthenaFramework/wiki/Shockwave-Ability)
 ***
 ### Projectiles
 * [Projectile Comps](https://github.com/SmArtKar/AthenaFramework/wiki/Projectile-Comps)
