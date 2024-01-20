@@ -8,6 +8,7 @@
 * [Min Prey Body Size](https://github.com/SmArtKar/AthenaFramework/wiki/Min-Prey-Body-Size)
 * [Modular Things](https://github.com/SmArtKar/AthenaFramework/wiki/Modular-Equipment)
 * [Gene Locked Recipes and Buildings](https://github.com/SmArtKar/AthenaFramework/wiki/Gene-Locked-Recipes-and-Buildings)
+* [Additional Gene Drops](https://github.com/SmArtKar/AthenaFramework/wiki/Additional-Gene-Drops)
 ***
 ### Beams
 * [Beam ThingDefs](https://github.com/SmArtKar/AthenaFramework/wiki/Beam-ThingDefs)
