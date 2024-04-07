@@ -1,0 +1,1 @@
+``Graphic_CooldownWeapon`` will change its graphic based on whenever the item's owner is currently in cooldown or warmup stances. First subgraphic is default and used when on the ground, second is used for aiming, third for cooldown and forth for firing.
